@@ -1,0 +1,1 @@
+This is a style guide for styling Java code which is in the process of being written.
